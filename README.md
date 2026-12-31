@@ -1,5 +1,7 @@
 # routine-data-anomaly-detection
 
+[![tests](https://github.com/moseskizito/routine-data-anomaly-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/moseskizito/routine-data-anomaly-detection/actions/workflows/tests.yml)
+
 **How well do statistical and machine-learning methods catch data-entry errors in routine health data — and can they explain why?**
 
 Routine health information systems (DHIS2, eCHIS, national data warehouses) contain errors that distort indicators: double entries, extra digits, partial reports and values copied forward month after month. This repository benchmarks six detectors on simulated monthly facility data where every error is known, and produces a **plain-language reason for each flag**.
